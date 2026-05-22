@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #e63946;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #e63946;
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills span {
+    background: #e63946;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 20px;
+}
+
+/* TARJETAS */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    border-left: 6px solid #e63946;
+}
+
+.card h3 {
+    color: #e63946;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.card p {
+    color: #444;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+/* EFECTO DE AGRANDARSE */
+.card:hover {
+    transform: scale(1.07);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+footer {
+    background: #e63946;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 10px;
+    }
+}

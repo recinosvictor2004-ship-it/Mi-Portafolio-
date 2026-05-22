@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portada | Victor Recinos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="container1">
+            <div class="panel panel-left">
+                <h1>Victor Recinos</h1>
+                <p>Bienvenido a mi portafolio profesional</p>
+                <a href="portafolio.html" class="btn">Entrar al portafolio</a>
+            </div>
+        </div>
+
+        <div class="container2">
+            <div class="panel panel-right">
+                <h1>Futuro Ingeniero</h1>
+                <p>Victor Recinos</p>
+            </div>
+        </div>
+
+    </div>
+ <script>
+    document.addEventListener("mousemove", function(e) {
+        const container = document.querySelector(".container");
+        const mitad = window.innerWidth / 2;
+
+        if (e.clientX > mitad) {
+            container.classList.add("swap");   
+        } else {
+            container.classList.remove("swap"); 
+        }
+    });
+    </script>
+
+</body>
+
+</html>
+
